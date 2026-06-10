@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a23fecf247c440c4b9188a2e6f2ce4c5, type: 3}
+  m_Name: ChipPrefab
+  m_EditorClassIdentifier: 
+  chipName: RandomChip_3635
+  targetType: 0
+  tier: 0
+  possibleStats: 0000000001000000020000000300000004000000050000000600000007000000
+  valueRanges:
+  - {x: -9, y: 10}
+  - {x: -6, y: 8}
+  - {x: -5, y: 7}
+  - {x: -9, y: 10}
+  - {x: -9, y: 10}
+  - {x: -7, y: 8}
+  - {x: -10, y: 20}
+  - {x: -6, y: 8}
+  icon: {fileID: 0}
+  numberOfStats: 2

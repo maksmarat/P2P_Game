@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 756db5f1669f0d64abc739378f011ff3, type: 3}
+  m_Name: ammunition_Fire
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeDefinition
+  upgradeId: 7
+  levels:
+  - material: {fileID: 2100000, guid: 7789685d031b24848b7d04b5d92732e9, type: 2}
+    sprite: {fileID: 21300000, guid: 9136d4fffc04e404c901678f8fbce72d, type: 3}

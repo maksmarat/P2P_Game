@@ -1,0 +1,65 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+
+# Unity cache and crash reports
+[Rr]ecordings/
+[Aa]ssets/AssetStoreTools*
+[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+sysinfo.txt
+*.stackdump
+
+# Unity generated files
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# IDEs
+.vs/
+.vsconfig
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Visual Studio / Rider / JetBrains
+ExportedObj/
+*.consulo
+*.sln.DotSettings.user
+
+# Builds and package output
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.exe
+*.x86
+*.x86_64
+*.zip
+*.tar
+*.rar
+*.7z
+
+# Crashlytics and external tooling
+crashlytics-build.properties
+
+# Local Steamworks helper file; app id 480 is the public Spacewar test id.
+steam_appid.txt

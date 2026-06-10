@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 756db5f1669f0d64abc739378f011ff3, type: 3}
+  m_Name: Explosion
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeDefinition
+  upgradeId: 4
+  levels:
+  - material: {fileID: 2100000, guid: d84dd472b754ee84f8b17be284309832, type: 2}
+    sprite: {fileID: 21300000, guid: 260f207ac87166247821549fea3cf644, type: 3}
+  - material: {fileID: 2100000, guid: 6362d4f178528c7439f0930bbb66a0f6, type: 2}
+    sprite: {fileID: 21300000, guid: ad5b6c6981adfdc4e962f011c6deff49, type: 3}
+  - material: {fileID: 2100000, guid: 548ce3a2c084a4b4fad324002ea21d6f, type: 2}
+    sprite: {fileID: 21300000, guid: 1ee674f3560dcca4980e4b6f96f508bd, type: 3}

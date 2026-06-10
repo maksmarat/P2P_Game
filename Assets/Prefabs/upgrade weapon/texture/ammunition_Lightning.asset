@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 756db5f1669f0d64abc739378f011ff3, type: 3}
+  m_Name: ammunition_Lightning
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeDefinition
+  upgradeId: 9
+  levels:
+  - material: {fileID: 2100000, guid: 28b83167edafac940829ceb9c1dc3332, type: 2}
+    sprite: {fileID: 21300000, guid: 6f6277ee10ccbb647a854748137e0fa6, type: 3}

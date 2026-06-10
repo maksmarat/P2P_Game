@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - NetworkManager
+  - Interactable
+  - Lighting
+  - Directional Light
+  - Player Info
+  - Enemy
+  - Cube
+  - Bullet
+  - cube
+  - Chat
+  - PlayersNicknames
+  - KillAura
+  - ExplosionAura
+  - Main Player Info
+  - Upgrade Weapon
+  - inventoryPartsObject
+  - handsPartsObject
+  - floor
+  - EnemyBullet
+  - Wall
+  - EnemyWeapon
+  - EnemySpawn
+  - HelpInfoText
+  - Hand part
+  - MeleeTypeWeapon
+  - TeleportPointGameObject
+  - New Weapon
+  - Disposable Upgrade
+  - Chip
+  - EnemyMeleeTypeWeapon
+  - Melee Weapon
+  - ClientReady_Btn
+  - isReady
+  - SpawnBossUI
+  - weapon parts
+  - Artifact
+  - Final Stats Info
+  - Laser
+  - Laser Weapon
+  - Range Weapon
+  - Paint Brush
+  - Paint Weapon
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Ground
+  - Player
+  - Enemy
+  - Trigger
+  - Wall
+  - Upgrade Weapon
+  - Enemy Bullet
+  - New Weapon
+  - Disposable Upgrade
+  - Chip
+  - Start
+  - SpawnBoss
+  - Artifact
+  - ArtifactManager
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  m_RenderingLayers:
+  - Default
